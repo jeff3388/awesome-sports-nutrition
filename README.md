@@ -167,6 +167,7 @@ These are the authoritative consensus documents practitioner should know:
 ## Open-Access Calculators & Tools
 
 - [OpenFoodFacts API](https://world.openfoodfacts.org/data) — Free, open-source nutritional database covering 3M+ foods. REST API available.
+  - [openfoodfacts-python](https://github.com/openfoodfacts/openfoodfacts-python) — Python client for OpenFoodFacts API (3M+ foods database).
 - [USDA FoodData Central](https://fdc.nal.usda.gov/) — US Department of Agriculture's comprehensive nutrient database. Free API.
 - [Cronometer](https://cronometer.com/) — Micronutrient tracking tool with USDA/NCCDB data. Free tier available.
 - [TrainingPeaks — Nutrition Planning Guide](https://www.trainingpeaks.com/) — Free articles on periodised nutrition for endurance athletes.
